@@ -18,7 +18,7 @@
 
 body {
 	background: #AB111E;
-	color: #FFF;
+	color: #FDE;
 	font-family: "Roboto Flex", "Roboto", sans-serif;
 	font-optical-sizing: auto;
 	padding: 2rem;
@@ -47,9 +47,32 @@ h1 .logo-serif {
 	font-optical-sizing: auto;
 }
 
+ul {
+	list-style: none;
+	padding: 0;
+}
+
+a {
+	color: #FDE;
+	font-weight: 600;
+	text-decoration: 0;
+}
+
+a:hover {
+	color: #FFF;
+}
+
+.elevator {
+	font-size: 2rem;
+}
+
 .motto {
 	font-family: "EB Garamond", serif;
 	font-weight: 700;
 	font-style: italic;
-	font-size: 4rem;
+	font-size: 3rem;
+}
+
+.underline {
+	text-decoration: underline;
 }
